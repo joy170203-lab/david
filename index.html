@@ -233,6 +233,8 @@ button.sc-open{background:transparent;font-family:inherit;cursor:pointer}
 .maker b{color:var(--ink);font-weight:900}
 .maker .way{display:inline-flex;align-items:center;gap:0 9px;white-space:nowrap}
 .maker .way i{font-style:normal;color:#B9C0CC}
+.maker .sep{color:#B9C0CC}
+@media (max-width:520px){.maker{flex-direction:column;gap:0}.maker .sep{display:none}}
 .maker a{color:var(--ink);font-weight:800;text-decoration:none;border-bottom:1px solid rgba(11,31,58,.22)}
 .maker a:hover{border-bottom-color:var(--ink)}
 .cc{text-align:center;font-size:12px;color:var(--mute);line-height:1.6;padding:0 20px calc(34px + env(safe-area-inset-bottom));margin:0}
@@ -368,7 +370,7 @@ button.sc-open{background:transparent;font-family:inherit;cursor:pointer}
 </section>
 
 <p class="foot">적은 가게 정보는 이 화면 안에서만 쓰이고 어디에도 보내지지 않아요. 다음에 열면 적어 둔 내용이 그대로 남아 있어요.</p>
-<div class="maker"><span class="who">제작·문의: <b>나홍재</b></span><span class="way"><a href="tel:+821080012046">010-8001-2046</a><i>·</i>joy170203@gmail.com</span></div>
+<div class="maker"><span class="who">제작·문의: <b>나홍재</b></span><span class="sep">·</span><span class="way"><a href="tel:+821080012046">010-8001-2046</a><i>·</i>joy170203@gmail.com</span></div>
 <p class="cc">© 2026 나홍재 · 홈페이지 딱깍</p>
 <div class="toast" id="toast"></div>
 
