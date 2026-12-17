@@ -216,7 +216,7 @@ body.over{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.sc-card.live .sc-view img,.sc-card.live .sc-pview img,.sc-make:after,.sc-eye,.sc-head h2 em{animation:none}}
 .tpl-on{margin-top:10px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:#FFF8D1;border:1.5px solid var(--yel);border-radius:12px;padding:10px 12px;font-size:14px;font-weight:700;color:var(--ink);line-height:1.5}.tpl-on[hidden]{display:none}.tpl-on b{font-weight:900}.tpl-on button{margin-left:auto;border:0;border-radius:9px;background:var(--ink);color:#fff;font-size:13px;font-weight:800;line-height:1;font-family:inherit;padding:8px 10px;cursor:pointer}
 
-/* ── 영구 보관판 미니앱 추가분 (원본 CSS 위에 덧붙임) ── */
+/* ── 미니앱용 추가 스타일 ── */
 body{padding-bottom:calc(14px + env(safe-area-inset-bottom))}
 .hero .badge{margin-bottom:2px}
 .hint-note{display:block;margin-top:4px;font-size:13px;color:var(--mute)}
@@ -292,7 +292,7 @@ button.sc-open{background:transparent;font-family:inherit;cursor:pointer}
 </head>
 <body>
 <header class="hero"><div class="wrap">
-  <span class="badge">🗂️ 영구 보관판 · 원본 사이트가 닫혀도 계속 쓰는 주문서</span>
+  <span class="badge">✨ 홈페이지 딱깍 · AI 맞춤 홈페이지 주문서</span>
   <h1>홈페이지 <em>딱깍</em></h1>
   <p>가게 정보만 적으면 우리 가게에 딱 맞는 주문서가 만들어져요.<br>복사해서 내 AI에 붙여 넣으면 홈페이지가 바로 나와요.</p>
   <div class="steps">
@@ -317,7 +317,7 @@ button.sc-open{background:transparent;font-family:inherit;cursor:pointer}
   <section class="card form">
     <button class="ex" type="button" id="exBtn">예시 가게로 채워 보기</button>
     <h2><span>1</span>우리 가게 정보</h2>
-    <p class="hint">아는 것만 적어도 돼요. 비워 둔 칸은 홈페이지에서 빠져요.<br>하나도 안 적고 복사하면 AI가 먼저 물어봐요.<span class="hint-note">※ 원본의 「플레이스 불러오기」는 사이트 서버가 필요해 이 보관판에서는 아래 칸에 직접 적어 주세요.</span></p>
+    <p class="hint">아는 것만 적어도 돼요. 비워 둔 칸은 홈페이지에서 빠져요.<br>하나도 안 적고 복사하면 AI가 먼저 물어봐요.<span class="hint-note">※ 전화번호·주소는 네이버 플레이스에 적힌 그대로 옮겨 적으면 돼요.</span></p>
 
     <button type="button" class="undo" id="undoBtn" hidden>↶ 예시 넣기 전으로 되돌리기</button>
 
@@ -341,7 +341,7 @@ button.sc-open{background:transparent;font-family:inherit;cursor:pointer}
       <div class="f"><label for="sns">인스타그램·블로그 주소</label><input id="sns" placeholder="https://" autocomplete="off"></div>
       <div class="f"><label for="place">네이버 플레이스 주소 <small>길찾기·리뷰 단추에 연결</small></label><input id="place" placeholder="https://" autocomplete="off"></div>
       <div class="f"><label for="store">온라인 스토어 주소 <small>스마트스토어·쇼핑몰 · 「구매하기」 단추에 연결</small></label><input id="store" placeholder="https://" autocomplete="off"></div>
-      <div class="f"><label for="photos">가게 사진 주소 <small>한 줄에 하나 · 플레이스 불러오기로 자동</small></label><textarea id="photos" rows="3" placeholder="https://… (사진 주소)"></textarea></div>
+      <div class="f"><label for="photos">가게 사진 주소 <small>한 줄에 하나 · 사진 주소를 넣으면 홈페이지에 그대로 나와요</small></label><textarea id="photos" rows="3" placeholder="https://… (사진 주소)"></textarea></div>
       <div class="f"><label for="park">주차·찾아오는 길</label><input id="park" placeholder="예) 건물 뒤 무료 주차 3대 · ○○역 2번 출구 5분" autocomplete="off"></div>
     </details>
   </section>
@@ -637,7 +637,7 @@ button.sc-open{background:transparent;font-family:inherit;cursor:pointer}
     VIEW = s;
     $('vTitle').textContent = s.tpl.nm + ' · ' + s.d.name;
     $('vMeta').textContent = moodName(s.mood) + ' · ' + s.t + ' · ' + s.tpl.secs.length + '구역';
-    $('vBarUrl').textContent = 'ddakkak.daperm.com/showcase/' + s.k + '.html';
+    $('vBarUrl').textContent = 'joy170203-lab.github.io/david/showcase/' + s.k;
     $('vPcImg').src = 'img/' + s.k + '_pc.jpg'; $('vPcImg').alt = s.d.name + ' 컴퓨터 화면';
     $('vPhoneImg').src = 'img/' + s.k + '_m.jpg'; $('vPhoneImg').alt = s.d.name + ' 휴대폰 화면';
     $('vConcept').textContent = s.tpl.concept;

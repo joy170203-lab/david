@@ -990,5 +990,5 @@ window.DDAK = {
 }
 }
 ],
-"src": "https://ddakkak.daperm.com/"
+"src": "https://joy170203-lab.github.io/david/"
 };
