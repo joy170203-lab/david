@@ -15,3 +15,12 @@
 | `data.js` | 업종별 예시 데이터 |
 | `gen.js` | 프롬프트 생성 로직 |
 | `img/` | 업종별 예시 이미지 |
+
+## 배포
+
+- GitHub 저장소: `joy170203-lab/david` (public)
+- GitHub Pages는 `gh-pages` 브랜치를 그대로 배포합니다. `main`을 고친 뒤 아래처럼 밀면 사이트가 갱신됩니다.
+
+      git push origin main
+      git push origin main:gh-pages
+
