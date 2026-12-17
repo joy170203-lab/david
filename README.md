@@ -5,7 +5,7 @@
 
 - 설치 없음, 무료
 - 입력한 내용은 서버로 전송되지 않습니다 (모두 브라우저 안에서만 처리)
-- 사이트: https://joy170203-lab.github.io/ddakkak/
+- 사이트: https://joy170203-lab.github.io/david/
 
 ## 구성
 
